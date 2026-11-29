@@ -25,6 +25,7 @@ public class TooltipHandler {
 
         NBTTagCompound tag = ItemSlashBlade.getItemTagCompound(stack);
         String name = ItemSlashBladeNamed.CurrentItemName.get(tag);
+
         if (Tags.BLADE_KEY_CHILING.equals(name)) {
             event.getToolTip().add(1, I18n.format("chixiao.tooltip.chiling"));
 
@@ -35,6 +36,13 @@ public class TooltipHandler {
             TextFormatting color = ready ? TextFormatting.GREEN : TextFormatting.GRAY;
             event.getToolTip().add(2, color + I18n.format("chixiao.tooltip.awaken",
                     kills, ChixiaoBlade.REQUIRED_KILLS, soul, ChixiaoBlade.REQUIRED_PROUD_SOUL));
+            return;
+        }
+
+        if (Tags.BLADE_KEY_CHIXIAO.equals(name)) {
+            // 斩龙剑「赤霄」的背景设定，分两行写，避免单行过长
+            event.getToolTip().add(1, TextFormatting.GRAY + I18n.format("chixiao.tooltip.lore1"));
+            event.getToolTip().add(2, TextFormatting.GRAY + I18n.format("chixiao.tooltip.lore2"));
         }
     }
 }

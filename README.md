@@ -8,7 +8,7 @@
 
 <div align="center">
   <h2>Slashblade-Chixiao</h2>
-  <p>拔刀剑附属：唐刀「赤零」与「赤霄」</p>
+  <p>拔刀剑附属：唐刀「赤零」与斩龙剑「赤霄」</p>
   <img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/338f70fd-420b-43e8-9f26-4237e7c9b34f" />
 </div>
 
@@ -18,9 +18,12 @@
 
 把《明日方舟·终末地》里**陈千语**的佩刀「赤霄」做成 1.12.2 的拔刀剑，并为它补上设定中的前身——「赤霄剑·第零式」，也就是**赤零**。
 
-两把刀**共用同一套几何模型**，只有贴图不同，对应设定里"同一把剑的不同形态"。
+> 2026-11 起，赤霄的正式名称改为**斩龙剑「赤霄」**。
+> 两把刀的模型由 **BLISS** 重制，**共用同一套几何**，只有贴图不同，对应设定里「同一把剑的不同形态」。
 
-| | 唐刀「赤零」 | 唐刀「赤霄」 |
+> 雷神工业以火锻源石工艺打造的长剑，由龙门执政者魏彦吾赠与陈，有着斩断云霄的威力。
+
+| | 唐刀「赤零」 | 斩龙剑「赤霄」 |
 |---|---|---|
 | 定位 | 赤霄剑·第零式 | 老祖的剑 |
 | 特殊攻击 | **冽风霜** | **绝影** |
@@ -126,11 +129,21 @@ Gradle 需要 JDK 17+ 运行，编译目标为 Java 8。
 - 旧存档里的刀（NBT 存的是 10/11）会在玩家登录时**自动迁移**到新 id
 - 版本号在 `gradle.properties` 与 `Tags.java` 各有一份，升版需同时修改
 
+## 素材与图标
+
+- 模型：`assets/flammpfeil.slashblade/model/chiling|chixiao/*.obj`（三角面，组名遵循 SlashBlade 契约）
+- 贴图：两把刀各自一张 512×512 PNG
+- mod 图标：`assets/chixiao/icon.png`，由 [BladeIcons](https://github.com/maple-days/BladeIcons) 烘焙的赤零图标裁切而来
+
+> 换模型时注意两点：**组名必须是 `blade` / `blade_damaged` / `blade_fragment` / `sheath` / `effect` / `item_blade` / `item_damaged`**，
+> 且**只能有三角面**——四边形会让 SlashBlade 的解析器失败，表现为模型完全不显示。
+
 ## 致谢
 
 - **flammpfeil** —— SlashBlade 本体
 - **鹰角网络 / 明日方舟·终末地** —— 赤霄的原始设计与陈千语的角色设定
-- **MFn233** —— 两把刀的数值设计、SA 实现与模型
+- **BLISS** —— 唐刀「赤零」与斩龙剑「赤霄」的模型重制（2026-11）
+- **MFn233** —— 两把刀的数值设计、SA 实现、贴图与 mod 图标
 
 ## 许可
 

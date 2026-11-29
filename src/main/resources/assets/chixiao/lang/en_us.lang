@@ -2,8 +2,12 @@
 
 #Blades
 item.flammpfeil.slashblade.named.chiling.name=Tang Sword "ChiLing"
-item.flammpfeil.slashblade.named.chixiao.name=Tang Sword "ChiXiao"
+item.flammpfeil.slashblade.named.chixiao.name=Dragon-Slaying Sword "ChiXiao"
 chixiao.tooltip.chiling=ChiXiao Sword - Zeroth Form
+
+#ChiXiao lore
+chixiao.tooltip.lore1=A longsword forged by Raythean Industries with fire-forged originium craft.
+chixiao.tooltip.lore2=Gifted to Chen by Wei Yenwu, the governor of Lungmen. It can cleave the clouds.
 
 #Special attack
 flammpfeil.slashblade.specialattack.liefengshuang=LieFengShuang

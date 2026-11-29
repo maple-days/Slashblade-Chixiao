@@ -2,8 +2,12 @@
 
 #刀
 item.flammpfeil.slashblade.named.chiling.name=唐刀「赤零」
-item.flammpfeil.slashblade.named.chixiao.name=唐刀「赤霄」
+item.flammpfeil.slashblade.named.chixiao.name=斩龙剑「赤霄」
 chixiao.tooltip.chiling=赤霄剑——第零式
+
+#斩龙剑「赤霄」的设定
+chixiao.tooltip.lore1=雷神工业以火锻源石工艺打造的长剑，
+chixiao.tooltip.lore2=由龙门执政者魏彦吾赠与陈，有着斩断云霄的威力。
 
 #特殊攻击
 flammpfeil.slashblade.specialattack.liefengshuang=冽风霜
