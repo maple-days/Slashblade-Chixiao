@@ -9,7 +9,7 @@
 <div align="center">
   <h2>Slashblade-Chixiao</h2>
   <p>拔刀剑附属：唐刀「赤零」与斩龙剑「赤霄」</p>
-  <img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/338f70fd-420b-43e8-9f26-4237e7c9b34f" />
+  <img width="256" height="256" alt="icon" src="https://raw.githubusercontent.com/maple-days/Slashblade-Chixiao/master/src/main/resources/assets/chixiao/icon.png" />
 </div>
 
 ---
