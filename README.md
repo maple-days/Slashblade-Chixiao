@@ -14,4 +14,4 @@
 
 ---
 
-完整说明见 [AGENTS.md](AGENTS.md)。
+AI主导的说明见：[AGENTS.md](AGENTS.md)
